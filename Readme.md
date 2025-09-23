@@ -16,6 +16,11 @@ It is designed to perform specialized crawling tasks according to the private re
 
 ---
 
+### Example of Usage
+<img width="356" height="451" alt="image" src="https://github.com/user-attachments/assets/20fdda94-5f67-429d-8577-ba41f839955e" />
+
+---
+
 ## Installation  
 
 1. Clone the repository:  
@@ -48,8 +53,3 @@ After starting, a graphical interface will open where you can select the crawlin
 
 - This project is a **private solution** created to fulfill the specific requirements of a client.  
 - The code can be adapted for similar tasks if you need to work with the Ahrefs API or DataForSEO API.
-
-### Example Screenshot 
-  <img width="356" height="451" alt="image" src="https://github.com/user-attachments/assets/20fdda94-5f67-429d-8577-ba41f839955e" />
-
-
